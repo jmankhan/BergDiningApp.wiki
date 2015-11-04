@@ -1,0 +1,11 @@
+Welcome to the BergDiningApp wiki!
+
+This is the mobile application repo for the project. The server will send this app the menu it needs to display as a JSON string. The app will receive the string, parse it and convert it to a list of objects. It will use this data to populate various views through an adapter class. Below are pages with more details for each topic.
+
+Here is a useful [color pallete](http://www.color-hex.com/color-palette/325)
+
+Network
+Parsing
+Themes
+Views
+Adapters
