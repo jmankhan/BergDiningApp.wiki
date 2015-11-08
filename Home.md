@@ -4,6 +4,8 @@ This is the mobile application repo for the project. The server will send this a
 
 Here is a useful [color pallete](http://www.color-hex.com/color-palette/325)
 
+Here is an [album of mockups](http://imgur.com/a/eMigT)
+
 Network
 
 Parsing
