@@ -6,6 +6,8 @@ Here is a useful [color pallete](http://www.color-hex.com/color-palette/325)
 
 Here is an [album of mockups](http://imgur.com/a/eMigT)
 
+Here is a really good [material design guideline from Google](https://www.google.com/design/spec/components/grid-lists.html#)
+
 Network
 
 Parsing
