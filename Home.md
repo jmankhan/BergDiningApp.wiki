@@ -20,7 +20,7 @@ TABLE menu
 
 Server -> updated daily
 
-onUpdate() {
+onUpdate()
 
 	pull most recent entry
 
@@ -37,6 +37,13 @@ onUpdate() {
 		exit
 
 
+updateDB
+
+     connect to dining services
+
+     run html through parser and serializer
+
+     write serialized string to db
 endpoint
 
 	pull most recent entry
