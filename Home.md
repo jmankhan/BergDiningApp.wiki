@@ -8,12 +8,36 @@ Here is an [album of mockups](http://imgur.com/a/eMigT)
 
 Here is a really good [material design guideline from Google](https://www.google.com/design/spec/components/grid-lists.html#)
 
-Network
+Database Scheme:
+DB
 
-Parsing
+TABLE menu
 
-Themes
+	COLUMN	
 
-Views
+ROW	DATE	XML
 
-Adapters
+Server -> updated daily
+
+onUpdate() {
+
+	pull most recent entry
+
+	parse date
+
+	compare current_date to parsed_date
+
+	if(current_date >= parsed_date+7)
+
+		updateDB();
+
+	else
+
+		exit
+
+
+endpoint
+
+	pull most recent entry
+
+	serve
